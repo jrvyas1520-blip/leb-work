@@ -1,0 +1,17 @@
+class person:
+    def __init__(self,age):
+        self.__age = 1
+        self.set_age(age)
+    def get_age(self):
+        return self.__age
+    def set_age(self,age):
+        if age > 0:
+        self.__age = age
+        else:
+             print("age >= 0")
+    p = person(25)
+    print("age:",p.get_age())
+    p.set_age(-5)
+    print("age:",p.get_age())
+    p.set_age(30)
+    print("age:",p.get_age())
