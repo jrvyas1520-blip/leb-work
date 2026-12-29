@@ -1,0 +1,13 @@
+class teacher:
+    def teach(self):
+        print("teaching classes")
+class adminitrator:
+    def admin(self):
+        print("managing school administration.")
+class headmaster(teacher,adminitrator):
+    def oversee(self):
+        print("overseeing both teaching and administration.")
+hm = headmaster()
+hm.teach()
+hm.admin()
+hm.oversee()
